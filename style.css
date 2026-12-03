@@ -1,0 +1,318 @@
+
+/* GENERAL */
+
+body {
+    font-family: sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: rgb(31, 27, 97);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+h1 {
+    text-transform: uppercase;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.nav {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 20px;
+}
+
+.nav:hover {
+    background-color: rgb(4, 3, 43);
+}
+
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.p {
+    background-color: white;
+    max-width: 650px;
+    width: 100%;
+    padding: 40px 30px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 8px 24px #ddd;
+}
+
+
+
+#adnen {
+    width: 180px;
+    height: 180px;
+    border-radius: 25%;
+    border: 4px solid rgb(31, 27, 97);
+    margin-bottom: 20px;
+}
+
+#adnen:hover {
+    transform: scale(1.05);
+}
+
+.info h2 {
+    color: rgb(31, 27, 97);
+    font-size: 1.8rem;
+}
+
+.s {
+    color: #666;
+    font-size: 1.05rem;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #ddd;
+    margin: 25px 0;
+}
+
+.b {
+    text-align: justify;
+    color: #444;
+}
+
+
+.cm{
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+.cc{
+    width: 100%;
+    max-width: 850px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card, .cd {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px #ddd;
+}
+
+.card h2, .cd h2 {
+    color: rgb(31, 27, 97);
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+
+.sl{
+    padding-left: 20px;
+    color: #444;
+}
+
+.g2 {
+    display: flex;
+
+}
+
+.ti {
+    border-left: 3px solid rgb(31, 27, 97);
+    padding-left: 20px;
+}
+
+.ti{
+    margin-bottom: 20px;
+}
+
+.td{
+    color: #666;
+    font-weight: bold;
+}
+
+.ti h3 {
+    color: rgb(31, 27, 97);
+}
+
+.ti p {
+    color: #555;
+}
+
+
+.it {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.t {
+    background-color: #eef1f6;
+    color: rgb(31, 27, 97);
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+
+footer {
+    background-color: rgb(31, 27, 97);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.c {
+    margin: 10px 0 20px;
+    font-size: 0.95rem;
+}
+
+.c a {
+    color: #a8b2ff;
+    text-decoration: none;
+}
+
+.c a:hover {
+    text-decoration: underline;
+}
+
+
+.card div{
+
+
+    margin: 20px;
+}
+
+.sl img {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+.sl img:hover {
+    transform: scale(1.15);
+}
+li{
+    list-style-type: none;
+}
+
+
+
+
+
+.rm {
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+.rc{
+    width: 100%;
+    max-width: 1000px;
+    display: grid;
+
+}
+section{
+    margin: 20px;
+}
+.project {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px #ddd;
+}
+
+.project img {
+    width: 100%;
+    height: 180px;
+    border-radius: 8px;
+}
+
+.project h2 {
+    color: rgb(31, 27, 97);
+}
+
+.project p {
+    color: #555;
+}
+
+
+
+
+
+
+
+.cm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 15px;
+}
+
+.cc2 {
+    background-color: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px #ddd;
+}
+
+.cc2 h2 {
+    color: rgb(31, 27, 97);
+}
+
+.cc2 label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.cc2 input,
+.cc2 select,
+.cc2 textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+#bt {
+    background-color: rgb(31, 27, 97);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 20px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+#bt:hover {
+    background-color: rgb(4, 3, 43);
+}
+
+

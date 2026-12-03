@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Contact</title>
+</head>
+<body>
+
+    <header>
+        <h1>Contactez-moi</h1>
+        <nav>
+            <ul>
+                <li><a class="nav" href="index.html">Accueil</a></li>
+                <li><a class="nav" href="competence.html">Compétences</a></li>
+                <li><a class="nav" href="realiasation.html">Réalisations</a></li>
+                <li><a class="nav" href="ontact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="cm">
+
+        <section class="cc2">
+
+            <h2>Formulaire de contact</h2>
+
+            <form id="cf" onsubmit="verifier(); return false;">
+
+                <label>Nom :</label>
+                <input type="text" id="nom" required>
+
+                <label>Prénom :</label>
+                <input type="text" id="prenom" required>
+
+                <label>Email :</label>
+                <input type="email" id="email" required>
+
+                <label>Objet :</label>
+                <select id="objet" required>
+                    <option value="">Choisir un objet</option>
+                    <option value="Information">Information</option>
+                    <option value="Travail">Travail</option>
+                    <option value="Autre">Autre</option>
+                </select>
+
+                <label>Message :</label>
+                <textarea id="message" rows="5" required></textarea>
+
+                <button id="bt" type="submit">Envoyer</button>
+
+            </form>
+
+        </section>
+
+        <section class="cc2">
+            <h2>Mes coordonnées</h2>
+
+            <p>Email : votre.email@example.com</p>
+            <p>Ville : Votre ville, Tunisie</p>
+
+            <p>Réseaux sociaux :</p>
+
+            <div class="sl">
+                <a href="#"><img src="img/lin.png" alt="LinkedIn"></a>
+                <a href="#"><img src="img/twit.png" alt="Twitter"></a>
+                <a href="#"><img src="img/facebook.png" alt="Facebook"></a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Adnen Chaouachi — Tous droits réservés</p>
+    </footer>
+
+    <script src="contact.js"></script>
+
+</body>
+</html>
