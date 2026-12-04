@@ -1,6 +1,3 @@
-
-/* GENERAL */
-
 body {
     font-family: sans-serif;
     background-color: #f4f6f9;
@@ -120,7 +117,9 @@ hr {
     border-radius: 10px;
     box-shadow: 0 4px 10px #ddd;
 }
-
+.si{
+    border-left: 3px solid ;
+}
 .card h2, .cd h2 {
     color: rgb(31, 27, 97);
     border-bottom: 2px solid #eee;
