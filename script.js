@@ -6,7 +6,7 @@ function verifier() {
     objet = document.getElementById("objet").value;
     message = document.getElementById("message").value;
 
-    if (nom == "" || prenom == "" || email == "" || objet == "" || message == "") {
+    if (nom == "" || prenom == "" || email == "" || objet == "" || message == "" || isNaN(nom)==True || isNaN(prenom)==True  {
         alert("Remplir tous les champs");
     }
     else {
