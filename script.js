@@ -1,13 +1,13 @@
 
 function verifier() {
-    nom = document.getElementById("nom").value;
-    prenom = document.getElementById("prenom").value;
-    email = document.getElementById("email").value;
-    objet = document.getElementById("objet").value;
-    message = document.getElementById("message").value;
-
-    if (nom == "" || prenom == "" || email == "" || objet == "" || message == "" || isNaN(nom)==True || isNaN(prenom)==True  {
-        alert("Remplir tous les champs");
+    let nom = document.getElementById("nom").value;
+    let prenom = document.getElementById("prenom").value;
+    let email = document.getElementById("email").value;
+    let objet = document.getElementById("objet").value;
+    let message = document.getElementById("message").value;
+    if (nom == "" || prenom == "" || email == "" || objet == "" || message == "" ||
+        !isNaN(nom) || !isNaN(prenom)) {
+        alert("Remplir correctement tous les champs");
     }
     else {
         alert("Formulaire valide");
